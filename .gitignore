@@ -1,0 +1,10 @@
+# Compiled binaries
+/relay
+/relay-srv
+/relay-bench
+/relay-linux-amd64
+*.exe
+/gomux-relay
+/data/
+*.p8
+/.build/
